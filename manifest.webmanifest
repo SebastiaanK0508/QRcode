@@ -1,0 +1,9 @@
+{
+  "name": "QR Studio",
+  "short_name": "QR Studio",
+  "start_url": "index.php",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
